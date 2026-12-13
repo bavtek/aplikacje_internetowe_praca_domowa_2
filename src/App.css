@@ -224,9 +224,7 @@ main > section.faq {
     min-height: 70vh;
     text-align: center;
     background-color: var(--color-blue-dark);
-    background-image:
-        linear-gradient(rgba(11, 46, 85, 0.65), rgba(11, 46, 85, 0.65)),
-        url("../img/hero.jpg");
+    background-image: linear-gradient(rgba(11, 46, 85, 0.65), rgba(11, 46, 85, 0.65));
     background-size: cover;
     background-position: center;
 }
@@ -557,4 +555,94 @@ main > section.faq {
         grid-template-columns: repeat(2, 1fr);
         gap: 0.5rem;
     }    
+}
+
+/* --- NOWE FUNKCJONALNOŚCI REACT --- */
+.trip-summary {
+    max-width: 600px;
+    margin: 0 auto 1.5rem;
+    padding: 0.75rem 1.25rem;
+    text-align: center;
+    font-weight: 600;
+    color: var(--color-blue);
+    background-color: var(--color-white);
+    border: 2px solid var(--color-blue);
+    border-radius: var(--radius);
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.fav-btn {
+    align-self: flex-start;
+    margin-top: auto;
+    padding: 0.55rem 1rem;
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--color-blue);
+    background-color: var(--color-bg-alt);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.fav-btn.saved {
+    color: var(--color-white);
+    background-color: var(--color-blue);
+    border-color: var(--color-blue);
+}
+
+.gallery-grid img {
+    cursor: pointer;
+}
+
+.lightbox-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background-color: rgba(11, 46, 85, 0.88);
+}
+
+.lightbox-content {
+    position: relative;
+    max-width: 850px;
+    width: 100%;
+    text-align: center;
+    color: var(--color-white);
+}
+
+.lightbox-content img {
+    max-height: 75vh;
+    margin: 0 auto 1rem;
+    border-radius: var(--radius);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.lightbox-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+}
+
+@media (max-width: 480px) {
+    .lightbox-controls .btn {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+    }
 }
